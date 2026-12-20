@@ -61,8 +61,8 @@ Pipeline sobre uma foto com fundo difícil (tabuleiro de xadrez): canal a\* do C
 Requisitos: Python 3.11 ou mais novo. As bibliotecas estão no `requirements.txt`: NumPy, SciPy, scikit-image 0.26+, OpenCV, Matplotlib e Pillow.
 
 ```bash
-git clone https://github.com/hanrri/pdi-atividade-pratica-02.git
-cd pdi-atividade-pratica-02
+git clone https://github.com/hanrri/image-restoration-morphology.git
+cd image-restoration-morphology
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
